@@ -1,0 +1,23 @@
+{
+  "name": "validator-example",
+  "version": "1.0.0",
+  "description": "",
+  "private":true,
+  "scripts": {
+    "validator:build": "pnpm --filter validator build",
+    "validator:test": "pnpm --filter validator test",
+    "validator:dev": "pnpm --filter validator dev",
+    "playground:dev": "pnpm --filter playground dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.0.8",
+      "onFail": "download"
+    }
+  },
+  "type": "module"
+}
